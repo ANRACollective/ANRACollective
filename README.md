@@ -12,8 +12,9 @@ designed in Figma and shipped with Claude.
 - [LearnFP&A](https://learn-fpa.vercel.app) — FP&A, taught by doing
 - [trashtalks.earth](https://trashtalks.earth)
 
-The full story lives in the [pop-up portfolio](docs/POPUP-PORTFOLIO.md), a
-scrollable pop-up book with one spread per project.
+The portfolio exists twice: a [clean edition](https://anracollective.github.io/ANRACollective/)
+that lists everything at a glance, and a [pop-up book edition](https://anracollective.github.io/ANRACollective/book.html)
+where every website stands up out of the fold. (Concept notes: [docs/POPUP-PORTFOLIO.md](docs/POPUP-PORTFOLIO.md).)
 
 ## Contact
 
