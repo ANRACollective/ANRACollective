@@ -1,10 +1,6 @@
 # Anton Ranil
 
-Group Reporting & Consolidation Manager at **Rocktree Logistics**, Singapore.
-ACCA-qualified, ex-Deloitte and KPMG. I work on IFRS group reporting and
-multi-entity consolidation.
-
-*I close the books so the business can open doors.*
+All things consolidation and reporting.
 
 ## ANRA Collective
 
